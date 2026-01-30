@@ -1,1 +1,2 @@
 # Efecto-sobre-los-ingresos-netos-operativos
+Existen diferencias apreciables en los efectos inflacionarios que se han visto y los que dicho fenómeno introduce en los flujos operativos. En primer lugar, el problema de la determinación de la tasa se hace más complicado, pues a los inconvenientes ya vistos hay que agregar los ocasionados por el efecto acumulativo y cambiante de la misma, en razón del alejamiento en el tiempo de los flujos esperados en relación a la fecha programada de la inversión y del momento de producir los cálculos de las estimaciones. 
