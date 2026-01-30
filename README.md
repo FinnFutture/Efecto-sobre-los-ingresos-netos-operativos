@@ -1,0 +1,1 @@
+# Efecto-sobre-los-ingresos-netos-operativos
